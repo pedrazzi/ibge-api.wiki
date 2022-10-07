@@ -6,6 +6,22 @@ API referente aos países e às divisões político-administrativas do Brasil be
 - [Países](#países)
 
 ## Municípios
+- [Municípios por UF](#municípios-por-uf)
+### Municípios por UF
+```php
+require 'vendor/autoload.php';
+
+use Pedrazzi\Ibge\Localidades\Municipios;
+
+// instancia a class Municipios
+$local = new Municipios();
+
+// 35 código do estado de São Paulo
+$ufs = $local->uf('35'); 
+
+// 
+$result = $r->request()
+```
 
 ## Ufs
 
