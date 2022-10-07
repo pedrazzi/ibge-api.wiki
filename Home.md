@@ -16,6 +16,6 @@ Você deve adicionar o autoload.php do composer no seu arquivo PHP.
 require 'vendor/autoload.php';
 ```
 
-### Serviços
+## Serviços
 Documentação dos serviços disponíveis.
 * [Localidades](https://github.com/pedrazzi/ibge-api/wiki/Localidades)
