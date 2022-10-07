@@ -5,7 +5,7 @@
 Execute o seguinte comando para instalar esta biblioteca:
 
 ```bash
-> composer require pedrazzi/ibge-api
+composer require pedrazzi/ibge-api
 ```
 
 ## Como utilizar
