@@ -1,5 +1,7 @@
 # Documentação API IBGE
 
+Documentação da biblioteca `PHP` para consulta dos dados da API oficial do IBGE.
+
 ## Instalação
 
 Execute o seguinte comando para instalar esta biblioteca:
@@ -18,4 +20,8 @@ require 'vendor/autoload.php';
 
 ## Serviços
 Documentação dos serviços disponíveis.
+
 * [Localidades](https://github.com/pedrazzi/ibge-api/wiki/Localidades)
+
+>NOTA: a API faz apenas buscas por localidades: estados, cidades, regiões e países.
+Em breve serão implantadas novas requisições.
