@@ -17,10 +17,17 @@ use Pedrazzi\Ibge\Localidades\Municipios;
 $local = new Municipios();
 
 // 35 código do estado de São Paulo
-$ufs = $local->uf('35'); 
+$local->uf('35');
 
-// 
-$result = $r->request()
+// ordenar por nome (opcional)
+$local->setOrderName();
+
+// nivelar hierarquia na resposta do JSON (opcional)
+$local->setNivelado();
+
+// retorna resultado
+$result = $local->request();
+
 ```
 
 ## Ufs
