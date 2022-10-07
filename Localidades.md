@@ -89,6 +89,7 @@ $local->mesorregioes('3301|3302');
 $result = $local->request();
 ```
 ### Municípios por microrregião
+Obtém o conjunto de municípios do Brasil a partir das $id das microrregiões
 ```php
 require 'vendor/autoload.php';
 
@@ -109,15 +110,71 @@ $local->microrregioes('33001|33005');
 // retorna resultado
 $result = $local->request();
 ```
-Obtém o conjunto de municípios do Brasil a partir dos identificadores das microrregiões
 ### Municípios por região imediata
+Obtém o conjunto de municípios do Brasil a partir dos identificadores das regiões imediatas
 ```php
+require 'vendor/autoload.php';
+
+use Pedrazzi\Ibge\Localidades\Municipios;
+
+// instancia a classe Municipios
+$local = new Municipios();
+
+// Obtém os dados referentes aos municípios das regiões imediatas Colatina/ES (320005) e Cachoeiro de Itapemirim/ES (320007)
+$local->regioesImediatas('320005|320007');
+
+// ordenar por nome (opcional)
+// $local->setOrderName();
+
+// nivelar hierarquia na resposta do JSON (opcional)
+// $local->setNivelado();
+
+// retorna resultado
+$result = $local->request();
 ```
 ### Municípios por região intermediária
+Obtém o conjunto de municípios do Brasil a partir dos identificadores das regiões intermediárias
 ```php
+require 'vendor/autoload.php';
+
+use Pedrazzi\Ibge\Localidades\Municipios;
+
+// instancia a classe Municipios
+$local = new Municipios();
+
+// Obtém os dados referentes aos municípios das regiões intermediárias Luziânia - Águas Lindas de Goiás/GO (5206) e Rondonópolis/MT (5105)
+$local->regioesIntermediarias('5206|5105');
+
+// ordenar por nome (opcional)
+// $local->setOrderName();
+
+// nivelar hierarquia na resposta do JSON (opcional)
+// $local->setNivelado();
+
+// retorna resultado
+$result = $local->request();
 ```
 ### Municípios por região
+Obtém o conjunto de municípios do Brasil a partir dos identificadores das regiões
 ```php
+require 'vendor/autoload.php';
+
+use Pedrazzi\Ibge\Localidades\Municipios;
+
+// instancia a classe Municipios
+$local = new Municipios();
+
+// Obtém os dados referentes aos municípios das regiões Sudeste (3) e Sul (4)
+$local->regioes('3|4');
+
+// ordenar por nome (opcional)
+// $local->setOrderName();
+
+// nivelar hierarquia na resposta do JSON (opcional)
+// $local->setNivelado();
+
+// retorna resultado
+$result = $local->request();
 ```
 ## Ufs
 
