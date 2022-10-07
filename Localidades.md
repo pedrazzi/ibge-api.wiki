@@ -3,6 +3,10 @@ API referente aos países e às divisões político-administrativas do Brasil be
 - [Municípios](#municípios)
   - [Municípios](#municípios)
   - [Municípios por UF](#municípios-por-uf)
+  - [Municípios por mesorregião](#municípios-por-mesorregião)
+  - [Municípios por região imediata](#municípios-por-região-imediata)
+  - [Municípios por região intermediária](#municípios-por-região-intermediária)
+  - [Municípios por região](#municípios-por-região)
 - [Ufs](#ufs)
 - [Regiões](#regiões)
 - [Países](#países)
@@ -10,6 +14,10 @@ API referente aos países e às divisões político-administrativas do Brasil be
 ## Municípios
 - [Municípios](#municípios)
 - [Municípios por UF](#municípios-por-uf)
+- [Municípios por mesorregião](#municípios-por-mesorregião)
+- [Municípios por região imediata](#municípios-por-região-imediata)
+- [Municípios por região intermediária](#municípios-por-região-intermediária)
+- [Municípios por região](#municípios-por-região)
 
 ### Municípios
 Obtém o conjunto de municípios do Brasil a partir dos respectivos identificadores
@@ -55,6 +63,18 @@ $local->uf('35');
 
 // retorna resultado
 $result = $local->request();
+```
+### Municípios por mesorregião
+```php
+```
+### Municípios por região imediata
+```php
+```
+### Municípios por região intermediária
+```php
+```
+### Municípios por região
+```php
 ```
 ## Ufs
 
