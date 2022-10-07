@@ -1,2 +1,2 @@
 # Documentação API IBGE
-* Localização
+* Localidades
