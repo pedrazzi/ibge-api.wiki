@@ -1,2 +1,2 @@
 # Documentação API IBGE
-* Localidades
+* [Localidades](https://github.com/pedrazzi/ibge-api/wiki/Localidades)
