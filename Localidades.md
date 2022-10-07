@@ -69,9 +69,45 @@ $result = $local->request();
 ### Municípios por mesorregião
 Obtém o conjunto de municípios do Brasil a partir dos identificadores das mesorregiões
 ```php
+require 'vendor/autoload.php';
+
+use Pedrazzi\Ibge\Localidades\Municipios;
+
+// instancia a classe Municipios
+$local = new Municipios();
+
+// Obtém os dados referentes aos municípios das mesorregiões Noroeste Fluminense/RJ (3301) e Norte Fluminense/RJ (3302)
+$local->mesorregioes('3301|3302');
+
+// ordenar por nome (opcional)
+// $local->setOrderName();
+
+// nivelar hierarquia na resposta do JSON (opcional)
+// $local->setNivelado();
+
+// retorna resultado
+$result = $local->request();
 ```
-### Municípios por microrregiões
+### Municípios por microrregião
 ```php
+require 'vendor/autoload.php';
+
+use Pedrazzi\Ibge\Localidades\Municipios;
+
+// instancia a classe Municipios
+$local = new Municipios();
+
+// Obtém os dados referentes aos municípios das microrregiões Itaperuna/RJ (33001) e Três Rios/RJ (33005)
+$local->microrregioes('33001|33005');
+
+// ordenar por nome (opcional)
+// $local->setOrderName();
+
+// nivelar hierarquia na resposta do JSON (opcional)
+// $local->setNivelado();
+
+// retorna resultado
+$result = $local->request();
 ```
 Obtém o conjunto de municípios do Brasil a partir dos identificadores das microrregiões
 ### Municípios por região imediata
