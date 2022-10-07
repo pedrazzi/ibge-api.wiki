@@ -17,7 +17,7 @@ Essa classe agrupa todas as classes da API de Localidades do IBGE
 ```php
 require 'vendor/autoload.php';
 
-use Pedrazzi\Ibge\Localidades\Localidades;
+use Pedrazzi\Ibge\Localidades;
 
 $local = new Localidades();
 
