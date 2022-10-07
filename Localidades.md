@@ -1,5 +1,6 @@
 # Localidades
 API referente aos países e às divisões político-administrativas do Brasil bem como meso e microrregiões.
+- [Classe Localidades](#classe-localidades)
 - [Municípios](#municípios)
   - [Municípios](#municípios)
   - [Municípios por UF](#municípios-por-uf)
@@ -11,7 +12,53 @@ API referente aos países e às divisões político-administrativas do Brasil be
 - [Ufs](#ufs)
 - [Regiões](#regiões)
 - [Países](#países)
+## Classe Localidades
+Essa classe agrupa todas as classes da API de Localidades do IBGE
+```php
+require 'vendor/autoload.php';
 
+use Pedrazzi\Ibge\Localidades\Localidades;
+
+$local = new Localidades();
+
+/* Instância Ufs */
+$ufs = $local::Ufs();
+
+// Busca estado de SP e RJ
+$ufs->get('35|33');
+$spRj = $ufs->request();
+
+/* Instância Municipios */
+$municipios = $local::Municipios();
+
+// municípios de SP
+$municipios->uf('35');
+$municipiosSp = $municipios->request();
+
+// todos municípios
+$municipios->municipios();
+$municipiosAll = $municipios->request();
+
+// municípios de Macapá-AP
+$municipios->municipios(1600303);
+$municipiosId = $municipios->request();
+
+// Outros metódos de pesquisa podem ser encontrados na documentação da classe Municipios()
+
+/* Instância paises */
+$regioes = $local::Regioes();
+
+// Busca regiões de Sudeste e Sul
+$regioes->get('3|4');
+$sudesteSul = $regioes->request();
+
+/* Instância Paises */
+$paises = $local::Paises();
+
+// Busca países Argentina e Brasil
+$paises->get('32|76');
+$argentinaBrasil = $paises->request();
+```
 ## Municípios
 - [Municípios](#municípios)
 - [Municípios por UF](#municípios-por-uf)
