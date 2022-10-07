@@ -177,7 +177,68 @@ $local->regioes('3|4');
 $result = $local->request();
 ```
 ## Ufs
+Obtém o conjunto de Unidades da Federação do Brasil a partir dos respectivos identificadores
+```php
+require 'vendor/autoload.php';
 
+use Pedrazzi\Ibge\Localidades\Ufs;
+
+// instancia a classe Ufs
+$local = new Ufs();
+
+// Obtém os dados referentes ao Rio de Janeiro (33) e São Paulo (35)
+$local->get('33|35');
+
+// ordenar por nome (opcional)
+// $local->setOrderName();
+
+// nivelar hierarquia na resposta do JSON (opcional)
+// $local->setNivelado();
+
+// retorna resultado
+$result = $local->request();
+```
 ## Regiões
+Obtém o conjunto de regiões a partir dos respectivos identificadores
+```php
+require 'vendor/autoload.php';
 
+use Pedrazzi\Ibge\Localidades\Regioes;
+
+// instancia a classe Regioes
+$local = new Regioes();
+
+// Obtéms os dados referentes às regiões Sudeste (3)e Sul (4)
+$local->get('3|4');
+
+// ordenar por nome (opcional)
+// $local->setOrderName();
+
+// nivelar hierarquia na resposta do JSON (opcional)
+// $local->setNivelado();
+
+// retorna resultado
+$result = $local->request();
+```
 ## Países
+Obtém o conjunto de países a partir dos respectivos identificadores
+```php
+require 'vendor/autoload.php';
+
+use Pedrazzi\Ibge\Localidades\Paises;
+
+// instancia a classe Paises
+$local = new Paises();
+
+// Obtéms os dados referentes aos países Argentina (32) e Brasil (76)
+$local->get('32|76');
+
+// ordenar por nome (opcional)
+// $local->setOrderName();
+
+// nivelar hierarquia na resposta do JSON (opcional)
+// $local->setNivelado();
+
+// retorna resultado
+$result = $local->request();
+```
